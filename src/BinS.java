@@ -25,7 +25,7 @@ public class BinS {
             arr[i] = b.nextInt();
         }
         if (biS(arr,n) == -1){
-            System.out.println("Not found");
+            System.out.println("Khong tim thay");
         } else {
             System.out.println(biS(arr,n));
         }
